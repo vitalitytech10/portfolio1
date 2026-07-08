@@ -1,1 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Humaira Muzaffar - Full Stack Developer & Graphic Designer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-elements">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
 
+    <div class="container">
+        <header class="glass-panel header">
+            <div class="header-content">
+                <h1>Humaira Muzaffar</h1>
+                <h2 class="titles">Full Stack Developer <span class="separator">|</span> Social Media Marketing Specialist <span class="separator">|</span> Graphic Designer</h2>
+                <div class="contact-info">
+                    <a href="tel:0321-4142176"><i class="fas fa-phone"></i> 0321-4142176</a>
+                    <a href="mailto:vitalitytech10@gmail.com"><i class="fas fa-envelope"></i> vitalitytech10@gmail.com</a>
+                    <span><i class="fas fa-map-marker-alt"></i> Pakistan (Lahore)</span>
+                    <span class="highlight"><i class="fas fa-briefcase"></i> 6+ Years Experience</span>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="left-column">
+                <section class="glass-panel section fade-in">
+                    <h3 class="section-title"><i class="fas fa-user"></i> Professional Summary</h3>
+                    <p>Highly skilled and results-driven <strong>Full Stack Developer</strong> with over <strong>6 years of professional experience</strong>, including <strong>6 years of service at AGL Company</strong>. Experienced in designing, developing, and maintaining modern web applications using the latest technologies. Strong background in <strong>Social Media Marketing</strong>, <strong>Graphic Designing</strong>, and UI/UX design. Proficient in industry-standard design tools including <strong>Photopea</strong>, <strong>Canva</strong>, and <strong>Figma</strong>, with complete knowledge of their advanced features. Passionate about delivering high-quality digital solutions that improve business performance and user experience.</p>
+                </section>
+
+                <section class="glass-panel section fade-in">
+                    <h3 class="section-title"><i class="fas fa-history"></i> Professional Experience</h3>
+                    <div class="experience-item">
+                        <div class="experience-header">
+                            <h4>Full Stack Developer</h4>
+                            <span class="company">AGL Company</span>
+                        </div>
+                        <div class="duration">Duration: 6 Years</div>
+                        <ul class="responsibilities">
+                            <li>Designed and developed responsive websites and web applications.</li>
+                            <li>Built both front-end and back-end solutions.</li>
+                            <li>Optimized website performance, security, and user experience.</li>
+                            <li>Integrated databases and APIs.</li>
+                            <li>Maintained existing applications and implemented new features.</li>
+                            <li>Collaborated with clients and teams to deliver successful projects.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section class="glass-panel section fade-in">
+                    <h3 class="section-title"><i class="fas fa-graduation-cap"></i> Education</h3>
+                    <div class="education-item">
+                        <h4>Bachelor of Science in Computer Science (BSCS)</h4>
+                    </div>
+                </section>
+            </div>
+
+            <div class="right-column">
+                <section class="glass-panel section fade-in">
+                    <h3 class="section-title"><i class="fas fa-laptop-code"></i> Technical Skills</h3>
+                    <div class="skills-grid">
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">PHP</span>
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">Bootstrap</span>
+                        <span class="skill-tag">Responsive Design</span>
+                        <span class="skill-tag">Git & Version Control</span>
+                        <span class="skill-tag">Canva</span>
+                        <span class="skill-tag">Figma</span>
+                        <span class="skill-tag">Photopea</span>
+                    </div>
+                </section>
+
+                <section class="glass-panel section fade-in">
+                    <h3 class="section-title"><i class="fas fa-star"></i> Core Skills</h3>
+                    
+                    <div class="core-skill-category">
+                        <h5>Web Development</h5>
+                        <p>Full Stack, Front-End, Back-End, Maintenance, DB Management, APIs</p>
+                    </div>
+
+                    <div class="core-skill-category">
+                        <h5>Graphic Designing</h5>
+                        <p>Logo Design, Social Media Posts, Banner & Flyer Design, UI/UX</p>
+                    </div>
+
+                    <div class="core-skill-category">
+                        <h5>Digital Marketing</h5>
+                        <p>Social Media Marketing, Facebook/Instagram Marketing, Content Creation, Brand Promotion</p>
+                    </div>
+                </section>
+
+                <section class="glass-panel section fade-in">
+                    <h3 class="section-title"><i class="fas fa-bolt"></i> Strengths</h3>
+                    <ul class="strengths-list">
+                        <li>Excellent Problem Solving</li>
+                        <li>Team Collaboration</li>
+                        <li>Time Management</li>
+                        <li>Strong Communication Skills</li>
+                        <li>Creative Thinking</li>
+                        <li>Project Management</li>
+                        <li>Attention to Detail</li>
+                    </ul>
+                </section>
+
+                <section class="glass-panel section fade-in">
+                    <h3 class="section-title"><i class="fas fa-language"></i> Languages</h3>
+                    <div class="languages-list">
+                        <span class="language-tag">English</span>
+                        <span class="language-tag">Urdu</span>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        // Simple Intersection Observer for fade-in animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.fade-in').forEach((element) => {
+            observer.observe(element);
+        });
+    </script>
+</body>
+</html>
